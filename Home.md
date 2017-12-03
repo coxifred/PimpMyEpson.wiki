@@ -16,14 +16,13 @@ _Here are the indispensables features i have implemented:_
 
 **1.Control EPSON projector from wifi and get informations (like Lamp hour).
 
-**2.Customs commands based on Epson documentation ([Here] (https://github.com/coxifred/PimpMyEpson/blob/master/ESCVP21_e_P.pdf)
+**2.Customs commands based on Epson documentation [Here]https://github.com/coxifred/PimpMyEpson/blob/master/ESCVP21_e_P.pdf)
 
 **3.Json feedback.
 
 **4.Custom network configuration (wifi,static dhcp..)
 
 **5.Updateable on the air.
-
 
 ## **Installation**
 
@@ -40,11 +39,11 @@ You could choose in network menu wifi mode (Station or AccessPoint), and dhcp or
 
 Wifi profile (Station or AccessPoint)
 
-![wifi](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/wifis.png?raw=true)
+![wifi](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/wifis.jpg?raw=true)
 
 Network profile (Static or DHCP)
 
-![network](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/network.png?raw=true)
+![network](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/network.jpg?raw=true)
 
 
 ## **Hardware**
