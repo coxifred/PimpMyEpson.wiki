@@ -44,6 +44,7 @@ Box printed :
 
 This box has been printed and built with openScad, an excellent 3D software designer [OPENScad](http://www.openscad.org/).
 No more click, you design your model with code, 3DAC (3D as code) :) (so easy to adjust).
+
 Click [here](https://github.com/coxifred/PimpMyEpson/blob/master/3d_printed/PimpMyEpson.stl) to download the openScad box file, as you see, very simple :
 
     /**
