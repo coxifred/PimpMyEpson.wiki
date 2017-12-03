@@ -4,8 +4,7 @@
 
 ## **Quick description**
 
-The purpose is to build a mini wifi projector control module.
-From base of simple Wemos R1 mini (ESP8266) Module.
+The purpose is to build a mini wifi projector control module with a simple Wemos R1 mini (ESP8266) Module.
 
 _All starts with a virtual overview:_
 
@@ -17,7 +16,7 @@ _Here are the indispensables features i have implemented:_
 
 **1.Control EPSON projector from wifi and get informations (like Lamp hour).
 
-**2.Customs commands based on Epson documentation ([here] (https://github.com/coxifred/PimpMyEpson/PimpMyEpson.scad))
+**2.Customs commands based on Epson documentation ([Here] (https://github.com/coxifred/PimpMyEpson/blob/master/ESCVP21_e_P.pdf)
 
 **3.Json feedback.
 
