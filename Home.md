@@ -4,10 +4,8 @@
 
 ## **Quick description**
 
-The purpose is to build an automated and wifi controlled rolling shutter switch.
-Numbers of existings switchs are either expansives (zwave) either risky for rolling shutter (chacon shortcuts), or simply closed protocols.The other constraint : keeping my Legrand Celiane switch.
-
-From base of simple NodeMcu (ESP8266) Module and Legrand Celiane wall switch, we're going to **Pimp my Celiane** Switch !
+The purpose is to build a mini wifi projector control module.
+From base of simple Wemos R1 mini (ESP8266) Module.
 
 _All starts with a virtual overview:_
 
@@ -44,6 +42,12 @@ Box printed :
  [here](https://github.com/coxifred/PimpMyEpson/blob/master/3d_printed/PimpMyEpson.stl).
 
 ![box](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/box.jpg?raw=true)
+
+## **Software**
+
+You can find sources here
+
+You can find image here (just upload to your wemos with arduino IDE or other flashtool)
 
 ## **Wiring**
 ![wiring](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/wiring.jpg?raw=true)
