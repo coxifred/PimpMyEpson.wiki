@@ -1,6 +1,6 @@
 ### **Welcome to the PimpMyEpson wiki!**
 
-![PimpMyEpson](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/fond.png?raw=true)
+![PimpMyEpson](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/title.png?raw=true)
 
 ## **Quick description**
 
@@ -117,7 +117,7 @@ You can find image here (just upload to your wemos with arduino IDE or other fla
 
 Some actions :
 
-![actions](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/actions.jpg?raw=true)
+![actions](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/action.jpg?raw=true)
 
 Custom command screen:
 
