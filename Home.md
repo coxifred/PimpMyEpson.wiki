@@ -39,9 +39,13 @@ Less than 10euros, found on known electronics websites.
 ![hardware](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/hardware.png?raw=true)
 
 Box printed :
- [here](https://github.com/coxifred/PimpMyEpson/blob/master/3d_printed/PimpMyEpson.stl).
-
+[here](https://github.com/coxifred/PimpMyEpson/blob/master/3d_printed/PimpMyEpson.stl).
 ![box](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/box.jpg?raw=true)
+
+This box has been printed and built with openScad, an excellent 3D software designer [OPENScad](http://www.openscad.org/).
+No more click, you design your model with code, 3DAC (3D as code) :).
+
+
 
 ## **Software**
 
