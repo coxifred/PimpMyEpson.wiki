@@ -1,4 +1,4 @@
-### **Welcome to the PimpMyCeliane wiki!**
+### **Welcome to the PimpMyEpson wiki!**
 
 ![PimpMyEpson](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/fond.png?raw=true)
 
