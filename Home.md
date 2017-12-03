@@ -39,7 +39,14 @@ Connect to the device with a wifi phone or tablet.
 
 You could choose in network menu wifi mode (Station or AccessPoint), and dhcp or static ip adress.
 
-![configuration](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/configuration.png?raw=true)
+Wifi profile (Station or AccessPoint)
+
+![wifi](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/wifis.png?raw=true)
+
+Network profile (Static or DHCP)
+
+![network](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/network.png?raw=true)
+
 
 ## **Hardware**
 
@@ -105,6 +112,20 @@ Click [here](https://github.com/coxifred/PimpMyEpson/blob/master/3d_printed/Pimp
 You can find sources here
 
 You can find image here (just upload to your wemos with arduino IDE or other flashtool)
+
+## **Utilisation**
+
+Some actions :
+
+![actions](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/actions.jpg?raw=true)
+
+Custom command screen:
+
+![custom](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/custom.jpg?raw=true)
+
+Api for command:
+
+Just use http://<module_ip>/command?cmd=<your_espon_command> in response, the videoprojector answer.
 
 ## **Wiring**
 ![wiring](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/wiring.jpg?raw=true)
