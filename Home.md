@@ -9,7 +9,7 @@ From base of simple Wemos R1 mini (ESP8266) Module.
 
 _All starts with a virtual overview:_
 
-![virtualOverview](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/overview.png?raw=true)
+![virtualOverview](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/overview.jpg?raw=true)
 
 ## **Features**
 
