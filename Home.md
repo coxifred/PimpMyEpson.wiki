@@ -16,6 +16,10 @@ _All starts with a virtual overview:_
 _Here are the indispensable feature i have implemented:_
 
 **1.Control EPSON projector from wifi and get informations (like Lamp hour).
+**2.Customs commands based on epson documentation ([here] (https://github.com/coxifred/PimpMyEpson/PimpMyEpson.scad))
+**3.Json feedback
+**4.Custom network configuration (wifi,static dhcp..)
+**5.Updateable on the air.
 
 ## **Installation**
 
