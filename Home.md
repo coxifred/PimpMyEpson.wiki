@@ -16,7 +16,7 @@ _Here are the indispensables features i have implemented:_
 
 **1.Control EPSON projector from wifi and get informations (like Lamp hour).
 
-**2.Customs commands based on Epson documentation [Here]https://github.com/coxifred/PimpMyEpson/blob/master/ESCVP21_e_P.pdf)
+**2.Customs commands based on Epson documentation [Here](https://github.com/coxifred/PimpMyEpson/blob/master/ESCVP21_e_P.pdf)
 
 **3.Json feedback.
 
