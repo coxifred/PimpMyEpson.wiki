@@ -165,5 +165,6 @@ After plugin Espon added:
 
 ![plugin](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/plugin.jpg?raw=true)
 
-Insert widget
+Insert widget:
+
 ![homeautomate](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/homeautomate.jpg?raw=true)
