@@ -128,7 +128,27 @@ Custom command screen:
 
 ![custom](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/custom.jpg?raw=true)
 
-Api for command:
+Json raw:
+
+// 20171204223950
+// http://<module_ip>/json
+
+{
+  "version": "1.0",
+  "starttime": 358453,
+  "ip": "192.168.1.92",
+  "netmask": "255.255.255.0",
+  "gateway": "192.168.1.1",
+  "wifimode": "ST",
+  "ipconfig": "STATIC",
+  "ssid": "TUSTI_WIFI",
+  "password": "****",
+  "lampeHours": "LAMP=495",
+  "powerState": "PWR=01"
+}
+
+
+Api for custom command:
 
 Just use http://<module_ip>/command?cmd=<your_espon_command> in response, the videoprojector answer.
 
