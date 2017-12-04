@@ -161,4 +161,9 @@ Just use http://<module_ip>/command?cmd=<your_espon_command> in response, the vi
 
 Some Gorilla's HomeAutomate integration:
 
-![box_real2](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/epson_real2.jpg?raw=true)
+After plugin Espon added:
+
+![plugin](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/plugin.jpg?raw=true)
+
+Insert widget
+![homeautomate](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/homeautomate.jpg?raw=true)
