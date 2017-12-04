@@ -50,6 +50,9 @@ Network profile (Static or DHCP)
 
 Less than 10euros, found on known electronics websites.
 
+ESP Wemos Mini D1 mini
+RS232 interface
+
 ![price](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/price.png?raw=true)
 
 Box printed :
@@ -130,7 +133,7 @@ Api for command:
 Just use http://<module_ip>/command?cmd=<your_espon_command> in response, the videoprojector answer.
 
 ## **Wiring**
-![wiring](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/wiring.jpg?raw=true)
+![wiring](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/wiring.png?raw=true)
 
 ## **Shots of reality (Proto #0)**
 
