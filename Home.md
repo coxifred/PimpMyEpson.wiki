@@ -50,7 +50,7 @@ Network profile (Static or DHCP)
 
 Less than 10euros, found on known electronics websites.
 
-![hardware](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/hardware.png?raw=true)
+![price](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/price.png?raw=true)
 
 Box printed :
 
