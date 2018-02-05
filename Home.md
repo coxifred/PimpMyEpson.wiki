@@ -28,7 +28,9 @@ _Here are the indispensables features i have implemented:_
 
 Just plug the box in the RS232 of your projector and bring USB power to the box.
 
-![installation](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/installation.png?raw=true)
+![installation](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/proj.png?raw=true)
+
+![installation2](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/proj2.png?raw=true)
 
 ## **Configuration**
 
@@ -64,6 +66,8 @@ Box printed :
 [STL render cover](https://github.com/coxifred/PimpMyEpson/blob/master/3d/PimpMyEpsonCouvercle.stl).
 
 ![box](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/box.jpg?raw=true)
+
+![box2](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/box2.jpg?raw=true)
 
 This box has been printed and built with openScad, an excellent 3D software designer [OPENScad](http://www.openscad.org/).
 No more click, you design your model with code, 3DAC (3D as code) :) (so easy to adjust).
