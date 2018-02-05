@@ -125,9 +125,9 @@ marche();
 
 ## **Software**
 
-You can find sources here
+You can find sources [here](https://github.com/coxifred/PimpMyEpson/tree/master/sources)
 
-You can find image here (just upload to your wemos with arduino IDE or other flashtool)
+You can find image  [here](https://github.com/coxifred/PimpMyEpson/tree/master/bin) (just upload to your wemos with arduino IDE or other flashtool)
 
 ## **Utilisation**
 
