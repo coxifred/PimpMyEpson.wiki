@@ -59,14 +59,16 @@ Box printed :
 
 ![printed](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/20171128_121402.jpg?raw=true)
 
-[STL render](https://github.com/coxifred/PimpMyEpson/blob/master/3d_printed/PimpMyEpson.stl).
+[STL render box](https://github.com/coxifred/PimpMyEpson/blob/master/3d/PimpMyEpsonBoite.stl).
+
+[STL render cover](https://github.com/coxifred/PimpMyEpson/blob/master/3d/PimpMyEpsonCouvercle.stl).
 
 ![box](https://github.com/coxifred/PimpMyEpson/blob/master/images_resources4wiki/box.jpg?raw=true)
 
 This box has been printed and built with openScad, an excellent 3D software designer [OPENScad](http://www.openscad.org/).
 No more click, you design your model with code, 3DAC (3D as code) :) (so easy to adjust).
 
-Click [here](https://github.com/coxifred/PimpMyEpson/blob/master/3d_printed/PimpMyEpson.scad) to download the openScad box file, as you see, very simple :
+Click [here](https://github.com/coxifred/PimpMyEpson/blob/master/3d/PimpMyEpson.scad) to download the openScad box file, as you see, very simple :
 
     /**
     Boite pour pimpMyEpson avec openScad
